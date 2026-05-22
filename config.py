@@ -1,0 +1,5 @@
+DATA_RAW_NPZ = './data/rawnpz'
+BATCH_SIZE = 1
+EPOCHS = 50
+LR = 1e-3
+WEIGHT_DECAY = 1e-4
