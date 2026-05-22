@@ -6,7 +6,7 @@ However, the data preprocessing parts have not been implemented. Hence to infere
 
 This implementation also skips calcuation of Relative Importance score (RI score).
 
-For Sampling and testing out the application, I have added a few preprocessed npz files of some DNA-protein Co-Crystals.
+**For Sampling and testing out the application, I have added a few preprocessed npz files of some DNA-protein Co-Crystals.**
 
 
 ## How to inference
